@@ -1,0 +1,41 @@
+{
+  "farmers": [
+    {
+      "id": "eb8c",
+      "name": "gatare kuro",
+      "phone": "0791982724"
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "phone": "25078815000",
+      "otp": "0001",
+      "rate": 10
+    }
+  ],
+  "orders": [
+    {
+      "id": "05a17455-77df-4c3f-96f1-48a3be4580c3",
+      "farmerId": "eb8c",
+      "farmerName": "gatare kuro",
+      "landArea": 2.7,
+      "rate": 10,
+      "quantity": 27,
+      "status": "approved",
+      "createdAt": "2026-02-10T03:04:52.992Z",
+      "updatedAt": "2026-02-10T03:06:01.926Z"
+    },
+    {
+      "id": "ce19bcc3-60e3-46ec-b22b-68288607f330",
+      "farmerId": "eb8c",
+      "farmerName": "gatare kuro",
+      "landArea": 2.6,
+      "rate": 10,
+      "quantity": 26,
+      "status": "declined",
+      "createdAt": "2026-02-10T03:05:08.089Z",
+      "updatedAt": "2026-02-10T03:06:03.664Z"
+    }
+  ]
+}
